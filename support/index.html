@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — Tex Fitness</title>
+    <style>
+        :root { --brand: #1A66FF; --bg: #F8F9FB; --card: #FFFFFF; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.5px; }
+        .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 32px; }
+        h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; }
+        h3 { font-size: 16px; font-weight: 600; margin: 20px 0 6px; }
+        p { color: #374151; font-size: 15px; line-height: 1.7; margin-bottom: 8px; }
+        a { color: var(--brand); }
+        .back { display: inline-block; margin-bottom: 24px; color: var(--brand); text-decoration: none; font-size: 14px; font-weight: 500; }
+        .email-btn {
+            display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px;
+            background: var(--brand); color: white; border-radius: 12px; text-decoration: none;
+            font-weight: 600; font-size: 16px; margin: 16px 0 32px; transition: opacity 0.2s;
+        }
+        .email-btn:hover { opacity: 0.9; color: white; }
+        .faq { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 12px; }
+        .faq h3 { margin: 0 0 8px; }
+        .faq p { margin: 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../" class="back">&larr; Back to Tex Fitness</a>
+        <h1>Help & Support</h1>
+        <p class="subtitle">Need help with Tex Fitness? We're here for you.</p>
+
+        <a href="mailto:nikita.dmitrieff@gmail.com" class="email-btn">Email Support</a>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <h3>How do I cancel my subscription?</h3>
+            <p>Go to your iPhone's Settings > Apple ID > Subscriptions > Tex Fitness Pro > Cancel Subscription. You'll retain access until the end of your billing period.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I delete my account?</h3>
+            <p>Open Tex Fitness > Settings > Delete Account. This permanently removes all your data. This action cannot be undone.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Why isn't my plan generating?</h3>
+            <p>Plan generation requires an active internet connection. If the issue persists, try force-closing and reopening the app. If the problem continues, contact us at the email above.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How does the AI create my workout plan?</h3>
+            <p>Tex Fitness uses GPT-4o to analyze your goals, experience level, available equipment, preferred training frequency, and target muscle groups to create a fully personalized 4-week training cycle with intelligent periodization.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Is my data safe?</h3>
+            <p>Yes. Your data is stored with enterprise-grade security using Supabase (AWS-hosted) with row-level security. We never sell your data. See our <a href="../privacy/">Privacy Policy</a> for full details.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Can I use the app without a subscription?</h3>
+            <p>Yes. You can explore the exercise library and basic features without subscribing. Tex Fitness Pro unlocks unlimited AI-generated plans, advanced analytics, and smart scheduling.</p>
+        </div>
+    </div>
+</body>
+</html>

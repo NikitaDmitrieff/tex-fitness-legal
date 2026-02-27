@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tex Fitness — Legal & Support</title>
+    <style>
+        :root {
+            --brand: #1A66FF;
+            --bg: #F8F9FB;
+            --card: #FFFFFF;
+            --text: #1C1C1E;
+            --muted: #6B7280;
+            --border: #E5E7EB;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+        .header {
+            text-align: center;
+            padding: 48px 0 40px;
+        }
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .header p {
+            color: var(--muted);
+            margin-top: 8px;
+            font-size: 16px;
+        }
+        .nav {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .nav a {
+            padding: 8px 20px;
+            border-radius: 20px;
+            background: var(--card);
+            color: var(--text);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            border: 1px solid var(--border);
+            transition: all 0.2s;
+        }
+        .nav a:hover, .nav a.active {
+            background: var(--brand);
+            color: white;
+            border-color: var(--brand);
+        }
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            border: 1px solid var(--border);
+        }
+        .card h2 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.3px;
+        }
+        .card h3 {
+            font-size: 17px;
+            font-weight: 600;
+            margin: 20px 0 8px;
+        }
+        .card p, .card li {
+            color: #374151;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        .card ul { padding-left: 20px; }
+        .card li { margin-bottom: 6px; }
+        .date { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+        .support-email {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background: var(--brand);
+            color: white;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            margin-top: 12px;
+            transition: opacity 0.2s;
+        }
+        .support-email:hover { opacity: 0.9; }
+        .footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            padding-top: 40px;
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+        }
+        .section { display: none; }
+        .section.active { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Tex Fitness</h1>
+            <p>AI-Powered Fitness Coaching</p>
+        </div>
+
+        <div class="nav">
+            <a href="#privacy" class="active" onclick="show('privacy')">Privacy Policy</a>
+            <a href="#terms" onclick="show('terms')">Terms & Conditions</a>
+            <a href="#support" onclick="show('support')">Support</a>
+        </div>
+
+        <!-- PRIVACY POLICY -->
+        <div id="privacy" class="section active">
+            <div class="card">
+                <h2>Privacy Policy</h2>
+                <p class="date">Effective Date: February 4, 2026</p>
+
+                <h3>1. Information We Collect</h3>
+                <p>We collect information you provide directly to us, such as when you create an account, update your profile, or communicate with us. This may include:</p>
+                <ul>
+                    <li>Name and email address</li>
+                    <li>Physical characteristics (height, weight, age, gender)</li>
+                    <li>Fitness goals, experience level, and equipment availability</li>
+                    <li>Workout history and exercise preferences</li>
+                    <li>Health data from Apple HealthKit (steps, active calories, walking distance) — only with your explicit permission</li>
+                </ul>
+
+                <h3>2. How We Use Your Information</h3>
+                <p>We use the information we collect to:</p>
+                <ul>
+                    <li>Provide, maintain, and improve our services</li>
+                    <li>Generate personalized workout plans using AI (OpenAI GPT-4o)</li>
+                    <li>Track your progress and adjust recommendations</li>
+                    <li>Send you service-related communications</li>
+                    <li>Analyze app usage to improve the user experience (via PostHog analytics)</li>
+                </ul>
+
+                <h3>3. AI-Generated Content</h3>
+                <p>Tex Fitness uses OpenAI's GPT-4o model to generate workout plans. Your fitness profile data (goals, experience, equipment, focus areas) is sent to OpenAI's API to create personalized training programs. OpenAI does not use this data to train their models (per their API data usage policy). No personally identifiable information (name, email) is sent to OpenAI.</p>
+
+                <h3>4. Data Storage & Security</h3>
+                <p>Your data is stored securely using Supabase (hosted on AWS) with Row Level Security (RLS) policies ensuring that only you can access your own data. All data transmission is encrypted via TLS/HTTPS. We do not sell, rent, or share your personal data with third parties for marketing purposes.</p>
+
+                <h3>5. Third-Party Services</h3>
+                <p>We use the following third-party services:</p>
+                <ul>
+                    <li><strong>Supabase</strong> — Authentication and database</li>
+                    <li><strong>OpenAI</strong> — AI workout plan generation</li>
+                    <li><strong>RevenueCat</strong> — Subscription management</li>
+                    <li><strong>PostHog</strong> — Privacy-friendly analytics</li>
+                    <li><strong>Apple HealthKit</strong> — Activity data (opt-in only)</li>
+                </ul>
+
+                <h3>6. Your Rights</h3>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Access your personal data</li>
+                    <li>Request correction of inaccurate data</li>
+                    <li>Delete your account and all associated data (via Settings > Delete Account)</li>
+                    <li>Withdraw consent for HealthKit data access at any time</li>
+                    <li>Opt out of analytics</li>
+                </ul>
+
+                <h3>7. Data Retention</h3>
+                <p>We retain your data as long as your account is active. When you delete your account, all personal data is permanently removed within 30 days. Anonymized, aggregated analytics data may be retained.</p>
+
+                <h3>8. Children's Privacy</h3>
+                <p>Tex Fitness is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
+
+                <h3>9. Changes to This Policy</h3>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new policy within the app.</p>
+
+                <h3>10. Contact Us</h3>
+                <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:nikita.dmitrieff@gmail.com">nikita.dmitrieff@gmail.com</a>.</p>
+            </div>
+        </div>
+
+        <!-- TERMS & CONDITIONS -->
+        <div id="terms" class="section">
+            <div class="card">
+                <h2>Terms & Conditions</h2>
+                <p class="date">Effective Date: February 4, 2026</p>
+
+                <h3>1. Acceptance of Terms</h3>
+                <p>By downloading, installing, or using Tex Fitness ("the App"), you agree to be bound by these Terms and Conditions. If you do not agree, do not use the App.</p>
+
+                <h3>2. Description of Service</h3>
+                <p>Tex Fitness is an AI-powered fitness coaching application that generates personalized workout plans, provides exercise demonstrations, and tracks workout progress.</p>
+
+                <h3>3. Subscriptions & Payments</h3>
+                <p>Tex Fitness Pro offers subscription plans (weekly, monthly, and yearly).</p>
+                <ul>
+                    <li>Payment is charged to your Apple ID account at confirmation of purchase</li>
+                    <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period</li>
+                    <li>Your account will be charged for renewal within 24 hours prior to the end of the current period</li>
+                    <li>You can manage and cancel your subscription in your device's Account Settings</li>
+                    <li>Any unused portion of a free trial period will be forfeited when you purchase a subscription</li>
+                </ul>
+
+                <h3>4. Medical Disclaimer</h3>
+                <p><strong>Tex Fitness is not a medical organization and does not provide medical advice.</strong> The workouts, exercise demonstrations, and information provided by this app are for educational and informational purposes only. They are not intended to be a substitute for professional medical advice, diagnosis, or treatment.</p>
+                <p>You should consult with your physician or other qualified health provider before beginning any exercise program, particularly if you have any pre-existing medical conditions or injuries. You agree that you are using this app at your own risk.</p>
+
+                <h3>5. AI-Generated Content</h3>
+                <p>Workout plans are generated by artificial intelligence and may not be perfect for every individual. While we strive for accuracy, AI-generated plans should be used as guidance, not absolute prescription. Always listen to your body and modify exercises as needed.</p>
+
+                <h3>6. User Responsibilities</h3>
+                <ul>
+                    <li>You are responsible for maintaining the confidentiality of your account</li>
+                    <li>You agree to provide accurate information during onboarding</li>
+                    <li>You acknowledge that exercise carries inherent risks</li>
+                    <li>You will not use the App for any unlawful purpose</li>
+                </ul>
+
+                <h3>7. Intellectual Property</h3>
+                <p>All content, features, and functionality of Tex Fitness are owned by the developer and are protected by copyright, trademark, and other intellectual property laws.</p>
+
+                <h3>8. Limitation of Liability</h3>
+                <p>To the maximum extent permitted by law, Tex Fitness and its developer shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the App.</p>
+
+                <h3>9. Termination</h3>
+                <p>We reserve the right to terminate or suspend your account at any time for violation of these Terms.</p>
+
+                <h3>10. EULA</h3>
+                <p>The standard Apple End User License Agreement (EULA) applies to your use of this app: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>.</p>
+
+                <h3>11. Changes to Terms</h3>
+                <p>We reserve the right to modify these terms at any time. Continued use of the App after changes constitutes acceptance of the new terms.</p>
+
+                <h3>12. Contact</h3>
+                <p>For questions about these Terms, contact us at <a href="mailto:nikita.dmitrieff@gmail.com">nikita.dmitrieff@gmail.com</a>.</p>
+            </div>
+        </div>
+
+        <!-- SUPPORT -->
+        <div id="support" class="section">
+            <div class="card">
+                <h2>Help & Support</h2>
+                <p>Need help with Tex Fitness? We're here for you.</p>
+
+                <h3>Contact Us</h3>
+                <p>For any questions, issues, or feedback, reach out to us directly:</p>
+                <a href="mailto:nikita.dmitrieff@gmail.com" class="support-email">
+                    Email Support
+                </a>
+
+                <h3>Common Questions</h3>
+
+                <h3>How do I cancel my subscription?</h3>
+                <p>Go to your iPhone's Settings > Apple ID > Subscriptions > Tex Fitness Pro > Cancel Subscription. You'll retain access until the end of your billing period.</p>
+
+                <h3>How do I delete my account?</h3>
+                <p>Open Tex Fitness > Settings > Delete Account. This permanently removes all your data. This action cannot be undone.</p>
+
+                <h3>Why isn't my plan generating?</h3>
+                <p>Plan generation requires an active internet connection. If the issue persists, try force-closing and reopening the app. If the problem continues, contact us.</p>
+
+                <h3>How does the AI create my workout plan?</h3>
+                <p>Tex Fitness uses GPT-4o to analyze your goals, experience level, available equipment, preferred training frequency, and target muscle groups to create a fully personalized 4-week training cycle with intelligent periodization.</p>
+
+                <h3>Is my data safe?</h3>
+                <p>Yes. Your data is stored with enterprise-grade security using Supabase (AWS-hosted) with row-level security. We never sell your data. See our <a href="#privacy" onclick="show('privacy')">Privacy Policy</a> for details.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Tex Fitness. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function show(section) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.nav a').forEach(a => a.classList.remove('active'));
+            document.getElementById(section).classList.add('active');
+            document.querySelector(`a[href="#${section}"]`).classList.add('active');
+        }
+        // Handle direct URL hash navigation
+        if (window.location.hash) {
+            const section = window.location.hash.replace('#', '');
+            if (['privacy', 'terms', 'support'].includes(section)) show(section);
+        }
+    </script>
+</body>
+</html>
